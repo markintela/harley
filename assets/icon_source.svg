@@ -1,0 +1,82 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#3c2a5e"/>
+    <stop offset="55%" stop-color="#a24a63"/>
+    <stop offset="100%" stop-color="#f3b45e"/>
+  </linearGradient>
+</defs>
+<rect width="300" height="300" rx="64" fill="url(#bg)"/>
+
+  <defs>
+    <linearGradient id="glossH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".5"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="saucerTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8E6FCE"/>
+      <stop offset="100%" stop-color="#6A4C93"/>
+    </linearGradient>
+    <linearGradient id="saucerBottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6A4C93"/>
+      <stop offset="100%" stop-color="#4d3670"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="150" cy="270" rx="96" ry="10" fill="#231b2e" opacity=".12"/>
+
+  <!-- saucer bottom hull -->
+  <path d="M40 214 Q150 250 260 214 Q246 244 150 254 Q54 244 40 214 Z" fill="url(#saucerBottom)" stroke="#231b2e" stroke-width="6"/>
+
+  <!-- saucer main disc -->
+  <ellipse cx="150" cy="206" rx="118" ry="34" fill="url(#saucerTop)" stroke="#231b2e" stroke-width="7"/>
+  <ellipse cx="150" cy="200" rx="118" ry="30" fill="url(#glossH)"/>
+
+  <!-- portholes -->
+  <g stroke="#231b2e" stroke-width="4">
+    <ellipse cx="86" cy="206" rx="15" ry="10" fill="#F3B45E"/>
+    <ellipse cx="128" cy="214" rx="15" ry="10" fill="#C9B6F2"/>
+    <ellipse cx="172" cy="214" rx="15" ry="10" fill="#F3B45E"/>
+    <ellipse cx="214" cy="206" rx="15" ry="10" fill="#C9B6F2"/>
+  </g>
+
+  <!-- cockpit opening (dark shadow where Harley sits) -->
+  <path d="M104 178 Q150 200 196 178 Q198 208 150 214 Q102 208 104 178 Z" fill="#231b2e"/>
+
+  <!-- waving arm (comes out to the left, behind the head) -->
+  <path d="M96 176 Q46 168 44 122 Q42 100 62 100" fill="none" stroke="#231b2e" stroke-width="14" stroke-linecap="round"/>
+  <path d="M96 176 Q46 168 44 122 Q42 100 62 100" fill="none" stroke="#4CAF7D" stroke-width="9" stroke-linecap="round"/>
+  <g>
+    <path d="M62 100 L58 82 M62 100 L50 90 M62 100 L66 80 M62 100 L74 88" stroke="#231b2e" stroke-width="8" stroke-linecap="round"/>
+    <path d="M62 100 L58 82 M62 100 L50 90 M62 100 L66 80 M62 100 L74 88" stroke="#4CAF7D" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- body peeking out of the dome -->
+  <path d="M118 190 Q150 176 182 190 L182 206 Q150 216 118 206 Z" fill="#4CAF7D" stroke="#231b2e" stroke-width="6"/>
+
+  <!-- antennae -->
+  <path d="M126 92 L106 46" stroke="#231b2e" stroke-width="8" stroke-linecap="round"/>
+  <path d="M174 92 L196 46" stroke="#231b2e" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="104" cy="40" r="12" fill="#F3B45E" stroke="#231b2e" stroke-width="7"/>
+  <circle cx="198" cy="40" r="12" fill="#F3B45E" stroke="#231b2e" stroke-width="7"/>
+
+  <!-- head -->
+  <path d="M92 140 Q86 68 150 62 Q214 68 208 140 L208 178 Q150 202 92 178 Z"
+        fill="#4CAF7D" stroke="#231b2e" stroke-width="7"/>
+  <path d="M92 140 Q86 68 150 62 Q214 68 208 140 L208 178 Q150 202 92 178 Z" fill="url(#glossH)"/>
+
+  <!-- eyes -->
+  <ellipse cx="122" cy="118" rx="30" ry="38" fill="#231b2e"/>
+  <ellipse cx="178" cy="118" rx="30" ry="38" fill="#231b2e"/>
+  <circle cx="112" cy="104" r="10" fill="#fff"/>
+  <circle cx="168" cy="104" r="10" fill="#fff"/>
+  <circle cx="130" cy="128" r="5" fill="#fff" opacity=".7"/>
+  <circle cx="186" cy="128" r="5" fill="#fff" opacity=".7"/>
+
+  <!-- smile -->
+  <path d="M126 160 Q150 176 174 160" stroke="#231b2e" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+  <!-- cheek blush, ties in the warm accent color used across the pack -->
+  <ellipse cx="100" cy="150" rx="10" ry="6" fill="#F3B45E" opacity=".5"/>
+  <ellipse cx="200" cy="150" rx="10" ry="6" fill="#F3B45E" opacity=".5"/>
+</svg>
